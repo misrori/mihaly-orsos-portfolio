@@ -43,16 +43,17 @@ const Intro = () => {
       content: (
         <div className="flex flex-col items-center gap-5 sm:gap-6">
           <div className="relative">
-            <div className="absolute -inset-6 rounded-full bg-primary/20 blur-3xl" />
-            <div className="relative rounded-full bg-gradient-to-br from-primary via-primary/40 to-transparent p-[3px] shadow-2xl">
-              <img
-                src="/misi_avatar.jpg"
-                alt="Mihály Orsós"
-                width={800}
-                height={800}
-                className="h-40 w-40 rounded-full object-cover sm:h-56 sm:w-56"
-              />
-            </div>
+            <img
+              src="/misi_portrait.jpg"
+              alt="Mihály Orsós"
+              width={960}
+              height={881}
+              className="h-48 w-auto object-contain mix-blend-lighten sm:h-64"
+              style={{
+                WebkitMaskImage: "linear-gradient(to bottom, #000 85%, transparent 100%)",
+                maskImage: "linear-gradient(to bottom, #000 85%, transparent 100%)",
+              }}
+            />
           </div>
           <p className="text-3xl font-semibold text-foreground sm:text-5xl">
             {t("intro.slide1.subtitle")}
@@ -61,6 +62,10 @@ const Intro = () => {
           <p className="text-lg text-secondary-foreground sm:text-2xl">{t("intro.slide1.tagline")}</p>
         </div>
       ),
+    },
+    {
+      title: t("intro.slide2.title"),
+      content: itemList("intro.slide2"),
     },
     {
       title: t("intro.slide3.title"),
@@ -129,10 +134,6 @@ const Intro = () => {
           </a>
         </div>
       ),
-    },
-    {
-      title: t("intro.slide2.title"),
-      content: itemList("intro.slide2"),
     },
   ];
 

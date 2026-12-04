@@ -9,7 +9,7 @@ const Hero = () => {
     <section className="relative flex min-h-screen items-center overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-br from-background via-background to-primary/5" />
 
-      <div className="container relative z-10 px-6">
+      <div className="container relative px-6 pb-10 pt-24">
         <div className="relative flex flex-col items-center text-center">
           {/* Profile photo */}
           <motion.div
@@ -18,16 +18,17 @@ const Hero = () => {
             transition={{ duration: 0.7 }}
             className="relative mb-8"
           >
-            <div className="absolute -inset-6 rounded-full bg-primary/20 blur-3xl" />
-            <div className="relative rounded-full bg-gradient-to-br from-primary via-primary/40 to-transparent p-[3px] shadow-2xl">
-              <img
-                src="/misi_avatar.jpg"
-                alt="Mihály Orsós"
-                width={800}
-                height={800}
-                className="h-44 w-44 rounded-full object-cover sm:h-60 sm:w-60 lg:h-72 lg:w-72"
-              />
-            </div>
+            <img
+              src="/misi_portrait.jpg"
+              alt="Mihály Orsós"
+              width={960}
+              height={881}
+              className="h-56 w-auto object-contain mix-blend-lighten sm:h-72 lg:h-80"
+              style={{
+                WebkitMaskImage: "linear-gradient(to bottom, #000 85%, transparent 100%)",
+                maskImage: "linear-gradient(to bottom, #000 85%, transparent 100%)",
+              }}
+            />
           </motion.div>
 
           <motion.h1
