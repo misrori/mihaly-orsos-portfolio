@@ -11,18 +11,23 @@ const Hero = () => {
 
       <div className="container relative z-10 px-6">
         <div className="relative flex flex-col items-center text-center">
-          {/* Profile photo - no circle background, just white border, bigger */}
+          {/* Profile photo */}
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.7 }}
-            className="mb-8"
+            className="relative mb-8"
           >
-            <img
-              src="/misi_no_bg.png"
-              alt="Mihály Orsós"
-              className="relative h-56 w-auto object-contain drop-shadow-2xl sm:h-72 lg:h-80"
-            />
+            <div className="absolute -inset-6 rounded-full bg-primary/20 blur-3xl" />
+            <div className="relative rounded-full bg-gradient-to-br from-primary via-primary/40 to-transparent p-[3px] shadow-2xl">
+              <img
+                src="/misi_avatar.jpg"
+                alt="Mihály Orsós"
+                width={800}
+                height={800}
+                className="h-44 w-44 rounded-full object-cover sm:h-60 sm:w-60 lg:h-72 lg:w-72"
+              />
+            </div>
           </motion.div>
 
           <motion.h1
