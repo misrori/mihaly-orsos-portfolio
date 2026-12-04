@@ -19,15 +19,11 @@ const Hero = () => {
             className="relative mb-8"
           >
             <img
-              src="/misi_portrait.jpg"
+              src="/misi_portrait.webp"
               alt="Mihály Orsós"
-              width={960}
-              height={881}
-              className="h-56 w-auto object-contain mix-blend-lighten sm:h-72 lg:h-80"
-              style={{
-                WebkitMaskImage: "linear-gradient(to bottom, #000 85%, transparent 100%)",
-                maskImage: "linear-gradient(to bottom, #000 85%, transparent 100%)",
-              }}
+              width={800}
+              height={843}
+              className="h-80 w-auto object-contain sm:h-[26rem] lg:h-[30rem]"
             />
           </motion.div>
 

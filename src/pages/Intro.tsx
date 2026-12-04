@@ -44,15 +44,11 @@ const Intro = () => {
         <div className="flex flex-col items-center gap-5 sm:gap-6">
           <div className="relative">
             <img
-              src="/misi_portrait.jpg"
+              src="/misi_portrait.webp"
               alt="Mihály Orsós"
-              width={960}
-              height={881}
-              className="h-48 w-auto object-contain mix-blend-lighten sm:h-64"
-              style={{
-                WebkitMaskImage: "linear-gradient(to bottom, #000 85%, transparent 100%)",
-                maskImage: "linear-gradient(to bottom, #000 85%, transparent 100%)",
-              }}
+              width={800}
+              height={843}
+              className="h-56 w-auto object-contain sm:h-80"
             />
           </div>
           <p className="text-3xl font-semibold text-foreground sm:text-5xl">
