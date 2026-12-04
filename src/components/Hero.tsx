@@ -21,9 +21,9 @@ const Hero = () => {
             <img
               src="/misi_portrait.webp"
               alt="Mihály Orsós"
-              width={800}
-              height={843}
-              className="h-80 w-auto object-contain sm:h-[26rem] lg:h-[30rem]"
+              width={600}
+              height={870}
+              className="h-72 w-auto object-contain sm:h-96 lg:h-[26rem]"
             />
           </motion.div>
 

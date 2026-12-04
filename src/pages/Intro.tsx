@@ -46,9 +46,9 @@ const Intro = () => {
             <img
               src="/misi_portrait.webp"
               alt="Mihály Orsós"
-              width={800}
-              height={843}
-              className="h-56 w-auto object-contain sm:h-80"
+              width={600}
+              height={870}
+              className="h-52 w-auto object-contain sm:h-72"
             />
           </div>
           <p className="text-3xl font-semibold text-foreground sm:text-5xl">
